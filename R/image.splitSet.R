@@ -48,7 +48,7 @@ image.splitSet <- function(x, filter.fdr=1, main="", max.label.length=50, full.n
 
   # determine widths of labels to optimize layout
   if (is.null(outfile)) X11(pointsize=pointsize)
-  else postscript(pointsize=pointsize)
+  else bitmap(file=outfile, res=res, pointsize=pointsize)
   plot(c(0), type="n") # plot nothing to make strwidth happy
   left.label.widths  <- strwidth( left.labels, units="inches")
   right.label.widths <- strwidth(right.labels, units="inches")
@@ -71,8 +71,7 @@ image.splitSet <- function(x, filter.fdr=1, main="", max.label.length=50, full.n
   # draw graph
   if (is.null(outfile)) X11(width=width, height=height, pointsize=pointsize)
   else { 
-    postscript(outfile, width=width, height=height, pointsize=pointsize, 
-               horizontal=TRUE, paper="special")
+    bitmap(file=outfile, width=width, height=height, res=res, pointsize=pointsize)
   }
   if (invert) par(bg="black", fg="white", col.axis="white", col.main="white") 
 

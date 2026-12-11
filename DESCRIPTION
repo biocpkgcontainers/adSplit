@@ -1,6 +1,6 @@
 Package: adSplit
 Title: Annotation-Driven Clustering
-Version: 1.85.0
+Version: 1.85.1
 Date: 2021-02-01
 Author: Claudio Lottaz, Joern Toedling
 Description: This package implements clustering of microarray gene
@@ -13,8 +13,9 @@ Depends: R (>= 2.1.0), methods (>= 2.1.0)
 Imports: AnnotationDbi, Biobase (>= 1.5.12), cluster (>= 1.9.1), GO.db
         (>= 1.8.1), graphics, grDevices, KEGGREST (>= 1.30.1),
         multtest (>= 1.6.0), stats (>= 2.1.0)
-Suggests: golubEsets (>= 1.0), vsn (>= 1.5.0), hu6800.db (>= 1.8.1)
+Suggests: golubEsets (>= 1.0), vsn (>= 1.5.0), hu6800.db (>= 1.8.1), knitr, rmarkdown
 LazyLoad: yes
 URL: http://compdiag.molgen.mpg.de/software/adSplit.shtml
 License: GPL (>= 2)
 biocViews: Microarray, Clustering
+VignetteBuilder: knitr

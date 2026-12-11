@@ -7,7 +7,7 @@ importMethodsFrom(Biobase, exprs)
 importFrom(cluster, agnes, diana)
 importFrom(graphics, axis, box, grid, hist, image, lines, mtext, par,
            plot, strwidth)
-importFrom(grDevices, dev.off, postscript, X11)
+importFrom(grDevices, dev.off, bitmap, X11)
 importFrom(multtest, mt.rawp2adjp)
 importFrom(stats, as.hclust, cutree, kmeans, var)
 importFrom(GO.db, GOTERM)
